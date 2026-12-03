@@ -4,27 +4,12 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Я - студент ВШЭ | Главная</title>
-    <!-- Использование тега style для базового оформления -->
-    <style>
-        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; background-color: #f4f4f9; color: #333; }
-        header, footer { background-color: #002d72; color: white; text-align: center; padding: 1rem; }
-        nav ul { list-style: none; padding: 0; display: flex; justify-content: center; gap: 20px; }
-        nav a { color: white; text-decoration: none; font-weight: bold; }
-        nav a:hover { text-decoration: underline; }
-        main { max-width: 800px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
-        aside { background: #e9ecef; padding: 15px; border-left: 5px solid #002d72; margin: 20px 0; }
-        table { width: 100%; border-collapse: collapse; margin-top: 15px; }
-        th, td { border: 1px solid #ddd; padding: 8px; text-align: left; }
-        th { background-color: #f2f2f2; }
-        .highlight { background-color: yellow; font-weight: bold; }
-    </style>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Семантический тег header (Шапка) -->
     <header>
         <h1>Я - студент ВШЭ</h1>
-        <!-- Семантический тег nav (Навигация) -->
         <nav>
             <ul>
                 <li><a href="index.html">Главная</a></li>
@@ -33,73 +18,67 @@
         </nav>
     </header>
 
-    <!-- Семантический тег main (Основной контент) -->
     <main>
         <section>
-            <h2>Добро пожаловать на мою страницу!</h2>
-            <p>Привет! Меня зовут <strong>Александр</strong>, и я являюсь студентом <em>Национального исследовательского университета «Высшая школа экономики»</em> (НИУ ВШЭ).</p>
-            <p>Я учусь на факультете <mark class="highlight">компьютерных наук</mark> и изучаю веб-технологии. ВШЭ — это место, где ценятся знания, амбиции и трудолюбие.</p>
+            <h2>Добро пожаловать!</h2>
+            <p>Привет! Меня зовут <strong>Маша</strong>, и я студентка <em>Национального исследовательского университета «Высшая школа экономики»</em> (НИУ ВШЭ).</p>
+            <p>Я учусь на факультете <mark class="highlight">МИЭМ</mark> и изучаю прикладную математику.</p>
             <br>
             <hr>
         </section>
 
-        <!-- Тег figure и figcaption для графики -->
         <figure>
-            <!-- Заглушка для изображения (используйте свою картинку) -->
-            <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c3/HSE_Building.jpg/800px-HSE_Building.jpg" 
-                 alt="Здание Высшей школы экономики" width="100%" style="border-radius: 8px;">
-            <figcaption>Здание ВШЭ на Покровском бульваре</figcaption>
+            <img src="https://miem.hse.ru/pubs/share/direct/1198410258.jpg" 
+                 alt="Здание МИЭМа" width="100%" style="border-radius: 8px;">
+            <figcaption>Здание МИЭМа в Строгино</figcaption>
         </figure>
 
         <article>
             <h3>Мои будни в университете</h3>
-            <p>Учеба в Вышке требует много сил, но это того стоит. Вот список моих основных задач на неделю:</p>
-            <!-- Нумерованный список -->
+            <p>Учеба в Вышке требует много сил, но это того стоит. Вот список моих задач на неделю:</p>
             <ol>
-                <li>Посещение лекций по <span style="color: blue;">Frontend-разработке</span>.</li>
-                <li>Подготовка к семинарам и выполнение домашних заданий.</li>
-                <li>Работа над командным проектом в учебной лаборатории.</li>
+                <li>Сходить на пары по <span style="color: blue;">Веб-программированию</span></li>
+                <li>Сделать лабораторные работы по Стохастическим прикладным моделям</li>
+                <li>Выпить кофе в Джеффрис (его открыли!)</li>
             </ol>
         </article>
 
-        <!-- Семантический тег aside (Боковая панель) -->
         <aside>
             <h3>Девиз ВШЭ</h3>
-            <p><strong>«Не для школы, а для жизни мы учимся»</strong> — этот принцип помогает мне не просто сдавать экзамены, а применять знания на практике.</p>
+            <p><strong>«Не для школы, а для жизни мы учимся»</strong></p>
         </aside>
 
         <section>
-            <h3>Мое расписание (Фрагмент)</h3>
-            <!-- Таблица с группировкой -->
+            <h3>Мое расписание</h3>
             <table>
-                <caption>Расписание занятий на неделю</caption>
+                <caption>Кусок расписания занятий на неделю</caption>
                 <thead>
                     <tr>
                         <th>День</th>
                         <th>Предмет</th>
-                        <th>Преподаватель</th>
+                        <th>Кабинет</th>
                     </tr>
                 </thead>
                 <tbody>
                     <tr>
                         <td>Понедельник</td>
-                        <td>Веб-программирование</td>
-                        <td>Смирнов А.А.</td>
+                        <td>НИС</td>
+                        <td>202</td>
                     </tr>
                     <tr>
-                        <td>Среда</td>
-                        <td>Базы данных</td>
-                        <td>Иванова Е.В.</td>
+                        <td>Вторник</td>
+                        <td>Теория управления</td>
+                        <td>413</td>
                     </tr>
                     <tr>
-                        <td>Пятница</td>
-                        <td>Алгоритмы</td>
-                        <td>Петров Д.С.</td>
+                        <td>Четверг</td>
+                        <td>Численные методы</td>
+                        <td>413</td>
                     </tr>
                 </tbody>
                 <tfoot>
                     <tr>
-                        <td colspan="3">Всего пар в неделю: 3</td>
+                        <td colspan="3">Всего пар в неделю: много</td>
                     </tr>
                 </tfoot>
             </table>
@@ -107,27 +86,22 @@
 
         <section>
             <h3>Интересные факты</h3>
-            <!-- Раскрывающийся блок (details/summary) -->
             <details>
                 <summary>Нажми, чтобы узнать секрет успешной сессии</summary>
-                <p>Главный секрет — не откладывать дедлайны на последнюю ночь! А еще можно послушать наш гимн:</p>
-                <!-- Тег audio для медиа -->
+                <p>Главный секрет - невообразимое количество кофеина. А еще можно слушать классическую музыку для поддержания настроения:</p>
                 <audio controls>
-                    <source src="https://www.w3schools.com/html/horse.mp3" type="audio/mpeg">
-                    Ваш браузер не поддерживает аудио.
+                    <source src="https://www.classic-music.ru/media/mp3/music/beethoven/s3-1.mp3" type="audio/mpeg">
                 </audio>
             </details>
         </section>
 
-        <!-- Тег noscript на случай отключенного JS -->
         <noscript>
             <p style="color: red;">Внимание: JavaScript отключен в вашем браузере. Некоторые интерактивные элементы могут не работать.</p>
         </noscript>
     </main>
 
-    <!-- Семантический тег footer (Подвал) -->
     <footer>
-        <p>&copy; <time datetime="2023-10-25">2023</time> Студент ВШЭ. Все права защищены.</p>
+        <p>&copy; <time datetime="2026-12-01">2026</time> Студент ВШЭ. Все права защищены.</p>
     </footer>
 
 </body>
