@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Я - студент ВШЭ | Контакты</title>
+    <style>
+        body { font-family: Arial, sans-serif; line-height: 1.6; margin: 0; padding: 0; background-color: #f4f4f9; color: #333; }
+        header, footer { background-color: #002d72; color: white; text-align: center; padding: 1rem; }
+        nav ul { list-style: none; padding: 0; display: flex; justify-content: center; gap: 20px; }
+        nav a { color: white; text-decoration: none; font-weight: bold; }
+        nav a:hover { text-decoration: underline; }
+        main { max-width: 600px; margin: 20px auto; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        fieldset { margin-bottom: 15px; border: 1px solid #ccc; padding: 15px; border-radius: 5px; }
+        legend { font-weight: bold; color: #002d72; }
+        .form-group { margin-bottom: 10px; }
+        label { display: block; margin-bottom: 5px; }
+        input[type="text"], input[type="email"], input[type="tel"], input[type="date"], textarea, select { width: 100%; padding: 8px; box-sizing: border-box; }
+        button { background-color: #002d72; color: white; border: none; padding: 10px 20px; cursor: pointer; font-size: 16px; border-radius: 5px; }
+        button:hover { background-color: #0047b0; }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Я - студент ВШЭ</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Главная</a></li>
+                <li><a href="contact.html">Обратная связь</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>Форма обратной связи</h2>
+            <p>Если у вас есть вопросы по поводу поступления, учебы или совместных проектов, заполните эту форму. Я обязательно отвечу!</p>
+            
+            <!-- Форма с методом POST -->
+            <form action="#" method="post">
+                
+                <fieldset>
+                    <legend>Личная информация</legend>
+                    
+                    <div class="form-group">
+                        <label for="name">Ваше имя:</label>
+                        <input type="text" id="name" name="name" placeholder="Иван Иванов" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Электронная почта:</label>
+                        <input type="email" id="email" name="email" placeholder="example@mail.ru" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="phone">Телефон:</label>
+                        <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67">
+                    </div>
+
+                    <div class="form-group">
+                        <label for="birthdate">Дата рождения:</label>
+                        <input type="date" id="birthdate" name="birthdate">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Информация об учебе</legend>
+                    
+                    <!-- Выпадающий список с группировкой -->
+                    <div class="form-group">
+                        <label for="faculty">Интересующий факультет:</label>
+                        <select id="faculty" name="faculty">
+                            <optgroup label="IT и математика">
+                                <option value="cs">Компьютерные науки</option>
+                                <option value="ami">Прикладная математика</option>
+                            </optgroup>
+                            <optgroup label="Экономика и бизнес">
+                                <option value="econ">Экономика</option>
+                                <option value="manag">Менеджмент</option>
+                            </optgroup>
+                        </select>
+                    </div>
+
+                    <!-- Поле с автодополнением (datalist) -->
+                    <div class="form-group">
+                        <label for="course">Направление подготовки:</label>
+                        <input list="courses" id="course" name="course" placeholder="Начните вводить...">
+                        <datalist id="courses">
+                            <option value="Программная инженерия">
+                            <option value="Искусственный интеллект">
+                            <option value="Веб-разработка">
+                            <option value="Кибербезопасность">
+                        </datalist>
+                    </div>
+
+                    <!-- Радиокнопки -->
+                    <div class="form-group">
+                        <label>Форма обучения:</label>
+                        <input type="radio" id="budget" name="study_form" value="budget" checked>
+                        <label for="budget" style="display:inline;">Бюджет</label>
+                        
+                        <input type="radio" id="paid" name="study_form" value="paid">
+                        <label for="paid" style="display:inline;">Платное</label>
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>Ваше сообщение</legend>
+                    
+                    <!-- Чекбоксы -->
+                    <div class="form-group">
+                        <label>Что вас интересует?</label>
+                        <input type="checkbox" id="events" name="interests" value="events">
+                        <label for="events" style="display:inline;">Мероприятия ВШЭ</label><br>
+                        
+                        <input type="checkbox" id="projects" name="interests" value="projects">
+                        <label for="projects" style="display:inline;">Студенческие проекты</label>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Текст сообщения:</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Напишите ваш вопрос здесь..."></textarea>
+                    </div>
+
+                    <!-- Прикрепление файла -->
+                    <div class="form-group">
+                        <label for="file">Прикрепить файл (например, резюме):</label>
+                        <input type="file" id="file" name="file">
+                    </div>
+                </fieldset>
+
+                <!-- Кнопки формы -->
+                <button type="submit">Отправить заявку</button>
+                <button type="reset" style="background-color: #888;">Очистить форму</button>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Студент ВШЭ. Связаться со мной: <a href="mailto:student@hse.ru" style="color: #ffcc00;">student@hse.ru</a></p>
+    </footer>
+
+</body>
+</html>
