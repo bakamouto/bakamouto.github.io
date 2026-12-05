@@ -4,7 +4,7 @@
         const mapElement = document.getElementById('map');
         if (!mapElement) return;
 
-        const hseCoords = [55.8031966231439, 37.40972356300949];
+        const hseCoords = [37.40972356300949, 55.8031966231439];
 
         const map = new ol.Map({
             target: 'map',
