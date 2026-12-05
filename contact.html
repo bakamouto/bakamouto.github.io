@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Я - студент ВШЭ | Контакты</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol@v9.2.4/ol.css">
+    <script src="https://cdn.jsdelivr.net/npm/ol@v9.2.4/dist/ol.js"></script>
 </head>
 <body>
 
@@ -25,7 +27,6 @@
 
             <form action="#" method="post">
 
-                <!-- ДОБАВЛЕНО: Скрытое поле для передачи ID или служебной информации -->
                 <input type="hidden" name="form_id" value="hse_contact_2026">
 
                 <fieldset>
@@ -46,7 +47,6 @@
                         <input type="tel" id="phone" name="phone" placeholder="+7 (999) 123-45-67">
                     </div>
 
-                    <!-- ДОБАВЛЕНО: Пароль, Ссылка на профиль, Дата рождения -->
                     <div class="form-group">
                         <label for="pwd">Пароль от личного кабинета (для проверки):</label>
                         <input type="password" id="pwd" name="password" placeholder="Введите пароль">
@@ -107,7 +107,6 @@
                         <label for="paid" style="display:inline;">Платная</label>
                     </div>
 
-                    <!-- ДОБАВЛЕНО: Числовые данные и диапазоны -->
                     <div class="form-group">
                         <label for="course_year">Курс обучения (от 1 до 4):</label>
                         <input type="number" id="course_year" name="course_year" min="1" max="4" step="1" value="1">
@@ -118,7 +117,6 @@
                         <input type="range" id="experience" name="experience" min="0" max="100" value="50">
                     </div>
 
-                    <!-- ДОБАВЛЕНО: Специфические даты -->
                     <div class="form-group">
                         <label for="start_month">Месяц начала учебы:</label>
                         <input type="month" id="start_month" name="start_month">
@@ -143,7 +141,6 @@
                 <fieldset>
                     <legend>Ваше сообщение</legend>
 
-                    <!-- ДОБАВЛЕНО: Строка поиска -->
                     <div class="form-group">
                         <label for="search_q">Поиск по сайту (необязательно):</label>
                         <input type="search" id="search_q" name="search" placeholder="Что ищем?">
@@ -158,7 +155,6 @@
                         <label for="projects" style="display:inline;">Студенческие проекты</label>
                     </div>
 
-                    <!-- ДОБАВЛЕНО: Выбор цвета -->
                     <div class="form-group">
                         <label for="fav_color">Любимый цвет (для оформления профиля):</label>
                         <input type="color" id="fav_color" name="fav_color" value="#002d72">
@@ -175,15 +171,18 @@
                     </div>
                 </fieldset>
 
-                <!-- Различные виды кнопок -->
                 <div class="button-group">
                     <button type="submit" class="btn">Отправить заявку</button>
                     <button type="reset" class="btn" style="background-color: #888;">Очистить форму</button>
 
-                    <!-- Обычная кнопка и input-кнопки для демонстрации -->
                     <input type="button" value="Просто кнопка" class="btn-outline">
                 </div>
             </form>
+        </section> <br><br>
+        <section>
+            <h2>Мы на карте</h2>
+            <p>МИЭМ (Таллинская, 34).</p>
+            <div id="map"></div>
         </section>
     </main>
 
@@ -191,5 +190,18 @@
         <p>&copy; <time datetime="2026-12-01">2026</time> Студент ВШЭ. Все права защищены.</p>
     </footer>
 
+    <div class="chat-widget">
+        <div class="chat-header">Чат с автором</div>
+        <div class="chat-messages" id="chat-messages">
+            <div class="chat-message bot">Привет! Напиши мне что-нибудь или запиши голосовое сообщение! Бип Буп.</div>
+        </div>
+        <div class="chat-input-area">
+            <input type="text" id="chat-text" placeholder="Ваше сообщение...">
+            <button id="btn-voice" type="button" title="Записать голосовое">🎤</button>
+            <button id="btn-send" type="button">➤</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
 </body>
 </html>
