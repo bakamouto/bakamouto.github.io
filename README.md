@@ -1,1 +1,1 @@
-# bakamouto.github.io
+# Учебный проект
